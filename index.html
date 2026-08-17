@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โรงเรียนธัญธารวิทยา - ยินดีต้อนรับ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0066cc 0%, #e6f2ff 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #0066cc;
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .school-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .school-location {
+            font-size: 1.1rem;
+            color: #e6f2ff;
+        }
+
+        /* Main Content */
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .welcome-container {
+            background-color: white;
+            border-radius: 15px;
+            padding: 50px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            max-width: 800px;
+            border-top: 5px solid #0066cc;
+        }
+
+        .welcome-title {
+            font-size: 2rem;
+            color: #0066cc;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        .welcome-message {
+            font-size: 1.2rem;
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .divider {
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, #0066cc, #e6f2ff);
+            margin: 20px auto;
+        }
+
+        /* Footer Styles */
+        footer {
+            background-color: #0066cc;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .footer-text {
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .school-title {
+                font-size: 1.8rem;
+            }
+
+            .welcome-container {
+                padding: 30px;
+            }
+
+            .welcome-title {
+                font-size: 1.5rem;
+            }
+
+            .welcome-message {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 class="school-title">โรงเรียนธัญธารวิทยา</h1>
+            <p class="school-location">อำเภอสุไหงปาดี จังหวัดนราธิวาส</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="welcome-container">
+            <h2 class="welcome-title">ยินดีต้อนรับ</h2>
+            <div class="divider"></div>
+            <p class="welcome-message">
+                ยินดีต้อนรับสู่เว็บไซต์ของโรงเรียนธัญธารวิทยา แหล่งศูนย์กลางของการศึกษาที่เน้นการพัฒนาบุคลิกภาพและความรู้ความสามารถของนักเรียน
+            </p>
+            <p class="welcome-message">
+                เรามุ่งมั่นในการสร้างสรรค์ผู้เรียนให้เป็นบุคคลที่มีคุณธรรม สติปัญญา และมีความพร้อมต่อการศึกษาต่อและการประกอบอาชีพในยุคดิจิทัล
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p class="footer-text">&copy; 2026 โรงเรียนธัญธารวิทยา สุไหงปาดี นราธิวาส</p>
+    </footer>
+</body>
+</html>
